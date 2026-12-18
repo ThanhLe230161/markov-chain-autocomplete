@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+._*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset cache (Hugging Face downloads): ignore everything, keep the folder
+data/cache/*
+!data/cache/.gitkeep
+
+# Raw and processed datasets: ignore contents, keep the folders
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Serialized model binaries: ignore contents, keep the folder
+models/**/*
+!models/**/
+!models/**/metadata.json
+!models/.gitkeep
+
+!results/metrics/*.json
+
+# Phase 5 run logs and smoke outputs
+results/logs/
+
+# Local experiments, editor state, and API credentials
+models/experiments/
+.claude/
+.env
+.env.*

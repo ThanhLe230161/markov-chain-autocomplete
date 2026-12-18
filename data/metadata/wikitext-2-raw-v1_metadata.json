@@ -1,0 +1,49 @@
+{
+  "dataset_name": "WikiText-2 (raw)",
+  "repository": "Salesforce/wikitext",
+  "configuration": "wikitext-2-raw-v1",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "source_url": "https://huggingface.co/datasets/Salesforce/wikitext",
+  "language": [
+    "en"
+  ],
+  "main_feature": "text",
+  "feature_type": "string",
+  "acquisition_date_utc": "2026-12-17T15:45:54+00:00",
+  "python_version": "3.14.2",
+  "datasets_library_version": "5.2.0",
+  "huggingface_hub_version": "2.8.0",
+  "storage_path": "data/raw/wikitext-2-raw-v1",
+  "license_information": [
+    "cc-by-sa-3.0",
+    "gfdl"
+  ],
+  "license_note": "Read with huggingface_hub.HfApi().dataset_info('Salesforce/wikitext') (card metadata of https://huggingface.co/datasets/Salesforce/wikitext); revision is the repository commit at acquisition time.",
+  "fingerprint_method": "SHA-256 over each row as 8-byte big-endian UTF-8 length + UTF-8 bytes",
+  "splits": {
+    "test": {
+      "expected_rows": 4358,
+      "actual_rows": 4358,
+      "empty_rows": 1467,
+      "non_empty_rows": 2891,
+      "total_characters": 1285622,
+      "sha256": "aae63fb7391158f5dfe24c9d6247b50f9fc36a104e3fc2500aabfcf76e35f1a0"
+    },
+    "train": {
+      "expected_rows": 36718,
+      "actual_rows": 36718,
+      "empty_rows": 12951,
+      "non_empty_rows": 23767,
+      "total_characters": 10892990,
+      "sha256": "4f33afc78605a12b4fe6cfdca7cf9c74053e54b725dad7fca9e7116eaa11a7f6"
+    },
+    "validation": {
+      "expected_rows": 3760,
+      "actual_rows": 3760,
+      "empty_rows": 1299,
+      "non_empty_rows": 2461,
+      "total_characters": 1142150,
+      "sha256": "d8fe767e70d09123ba6a30e6377184d7adbe347561fc37cf2125d962d71106cb"
+    }
+  }
+}

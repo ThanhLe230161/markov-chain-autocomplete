@@ -1,0 +1,258 @@
+{
+  "stage": "B",
+  "protocol": {
+    "metric_definition_version": "1.0",
+    "samples": {
+      "context_length": 3,
+      "first_target_index": 3,
+      "oov_targets_retained": true,
+      "abstentions_incorrect": true
+    },
+    "top_k": [
+      1,
+      3,
+      5
+    ],
+    "candidates": {
+      "strict": {
+        "M0": 0,
+        "M1": 1,
+        "M2": 2,
+        "M3": 3
+      },
+      "backoff": {
+        "B1": 1,
+        "B2": 2,
+        "B3": 3
+      },
+      "interpolation": {
+        "I1-high": [
+          0.1,
+          0.9
+        ],
+        "I1-mid": [
+          0.3,
+          0.7
+        ],
+        "I1-equal": [
+          0.5,
+          0.5
+        ],
+        "I2-high": [
+          0.1,
+          0.2,
+          0.7
+        ],
+        "I2-mid": [
+          0.2,
+          0.3,
+          0.5
+        ],
+        "I2-equal": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "I3-balanced": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "I3-higher": [
+          0.1,
+          0.1,
+          0.2,
+          0.6
+        ],
+        "I3-moderate": [
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "I3-lower": [
+          0.4,
+          0.3,
+          0.2,
+          0.1
+        ]
+      }
+    },
+    "selection_rule": [
+      "most Top-3 hits on validation",
+      "higher MRR@5",
+      "simpler: family strict < backoff < interpolation, then lower order, then config id",
+      "config id ascending"
+    ],
+    "overall_recommendation": "same rule applied to the three family winners",
+    "baseline": "M0",
+    "thresholds": {
+      "rare_context_max_count": 5,
+      "count_buckets": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          20,
+          null
+        ]
+      ]
+    },
+    "error_analysis": {
+      "error": "target not in top-3 (top-1 also reported)",
+      "categories": [
+        "oov_target",
+        "no_distribution",
+        "unseen_transition",
+        "ranking"
+      ],
+      "examples_per_category": 5,
+      "seed": 505
+    },
+    "bootstrap": {
+      "replications": 1000,
+      "seed": 2027,
+      "percentiles": [
+        2.5,
+        97.5
+      ],
+      "method": "paired percentile cluster bootstrap; cluster = article (level-1 heading)",
+      "interpolation": "linear between order statistics at p/100*(R-1)"
+    },
+    "latency": {
+      "queries": 2000,
+      "warmup": 200,
+      "seed": 11,
+      "timer": "perf_counter_ns",
+      "top_k": 5
+    },
+    "training_size": {
+      "budgets": [
+        10000,
+        50000,
+        100000,
+        500000,
+        1000000,
+        "full"
+      ],
+      "permutation_seed": 310,
+      "rule": "smallest prefix of one seeded permutation of train sentences with cumulative tokens >= budget; complete sentences; nested"
+    },
+    "prefix": {
+      "lengths": [
+        1,
+        2,
+        3
+      ],
+      "comparison_min_characters": 4,
+      "top_k": 5
+    },
+    "latency_and_size_informational_only": true
+  },
+  "protocol_sha256": "3b28fb5ad33ea696d2693d1ad72ef66be433c84f1c9c675788a485556431d9c6",
+  "amendments": [],
+  "registered_utc": "2026-12-18T07:36:44.025650+00:00",
+  "frozen": {
+    "configs": {
+      "M0": {
+        "family": "strict",
+        "max_order": 0,
+        "weights": null,
+        "validation_evidence": {
+          "n_samples": 155804,
+          "top1_hits": 11736,
+          "top3_hits": 22259,
+          "top5_hits": 30229,
+          "rr_sum": 17946.90000000194,
+          "mrr5": 0.11518895535417538,
+          "context_hits": 155804,
+          "suggestion_hits": 155804
+        }
+      },
+      "M1": {
+        "family": "strict",
+        "max_order": 1,
+        "weights": null,
+        "validation_evidence": {
+          "n_samples": 155804,
+          "top1_hits": 23480,
+          "top3_hits": 36113,
+          "top5_hits": 42059,
+          "rr_sum": 30367.183333332687,
+          "mrr5": 0.19490631391577037,
+          "context_hits": 150132,
+          "suggestion_hits": 150132
+        }
+      },
+      "B1": {
+        "family": "backoff",
+        "max_order": 1,
+        "weights": null,
+        "validation_evidence": {
+          "n_samples": 155804,
+          "top1_hits": 23601,
+          "top3_hits": 36812,
+          "top5_hits": 43060,
+          "rr_sum": 30767.699999999135,
+          "mrr5": 0.19747695822956493,
+          "context_hits": 150132,
+          "suggestion_hits": 155804
+        }
+      },
+      "I3-moderate": {
+        "family": "interpolation",
+        "max_order": 3,
+        "weights": [
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "validation_evidence": {
+          "n_samples": 155804,
+          "top1_hits": 25972,
+          "top3_hits": 40185,
+          "top5_hits": 47232,
+          "rr_sum": 33753.299999999144,
+          "mrr5": 0.21663949577673966,
+          "context_hits": 39663,
+          "suggestion_hits": 155804
+        }
+      }
+    },
+    "family_winners": {
+      "strict": "M1",
+      "backoff": "B1",
+      "interpolation": "I3-moderate"
+    },
+    "recommended": "I3-moderate",
+    "baseline": "M0",
+    "model_artifacts_sha256": {
+      "metadata.json": "049284cca2222bb77c6f230302d74cde645163940ef6b9a0fe725edd4c3e0c21",
+      "order_0.jsonl.gz": "c1ca30da152c4a76f045bed3bc9ebb653ee3618ed1a90d34b4dec8a2be3c7e73",
+      "order_1.jsonl.gz": "55a43059f5eea681d6d21d1d17d80e1b2ae40c7567617054471176731d382a2c",
+      "order_2.jsonl.gz": "6a906d604f5fb89a8b06bbb4eae5bbee149c7556e05120a828f8c8f6a9ab5bf8",
+      "order_3.jsonl.gz": "3722fe3d207ec1a07159409a2840d1a2ff84ddf941b4754ec1900d436d700e0d",
+      "vocabulary.json": "30b0ffe917f4e29c3ec1ae76db8736552bcf0a0301825461bee8f6b9e155e512"
+    },
+    "training_fingerprint": "c774b6bd91267a04a909d61d78301e73ede7e4fd1256bfa29a05f9339fdfaedf",
+    "validation_results_digest": "7293405fe3d5baef96d2c6e54b344f56fb6890457dd3d8fa0cafccf65ec2c8c9",
+    "git": {
+      "commit": null,
+      "dirty": null,
+      "note": "not a git repository (informational)"
+    },
+    "frozen_utc": "2026-12-18T08:09:30.437650+00:00"
+  },
+  "config_sha256": "751ec7e192c1e17d76b3d9e0b7dd5944c3d0d2d7a4c13da479ee41d1bc8139f5"
+}

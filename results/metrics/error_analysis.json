@@ -1,0 +1,1999 @@
+{
+  "protocol_sha256": "3b28fb5ad33ea696d2693d1ad72ef66be433c84f1c9c675788a485556431d9c6",
+  "config_sha256": "751ec7e192c1e17d76b3d9e0b7dd5944c3d0d2d7a4c13da479ee41d1bc8139f5",
+  "validation": {
+    "M0": {
+      "config_id": "M0",
+      "n_samples": 155804,
+      "errors_top3": 133545,
+      "errors_top1": 144068,
+      "categories_top3": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 127709
+      },
+      "categories_top1": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 138232
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 13402,
+        "possible_artifact_apostrophe_fragment": 402,
+        "possible_artifact_numeric": 5815,
+        "possible_artifact_single_character": 4896
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "earnings",
+              "in",
+              "kentucky"
+            ],
+            "target": "bolstering",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'bolstering' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "tikal",
+              "such",
+              "as"
+            ],
+            "target": "jimbal",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'jimbal' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "after",
+              "learning",
+              "about"
+            ],
+            "target": "nosek's",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'nosek's' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "formally",
+              "acknowledged",
+              "mongol"
+            ],
+            "target": "suzerainty",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'suzerainty' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "engines",
+              "built",
+              "by"
+            ],
+            "target": "humphrys",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'humphrys' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [],
+        "ranking": [
+          {
+            "context": [
+              "a",
+              "part",
+              "of"
+            ],
+            "target": "its",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('its') = 0.002261 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "title",
+              "character",
+              "and"
+            ],
+            "target": "his",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('his') = 0.005257 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "the",
+              "trout",
+              "creek"
+            ],
+            "target": "mountains",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('mountains') = 5.364e-05 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "kan",
+              "chitam",
+              "and"
+            ],
+            "target": "dates",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('dates') = 5.831e-05 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "iron",
+              "segments",
+              "were"
+            ],
+            "target": "all",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('all') = 0.001489 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": false
+    },
+    "M1": {
+      "config_id": "M1",
+      "n_samples": 155804,
+      "errors_top3": 119691,
+      "errors_top1": 132324,
+      "categories_top3": {
+        "oov_target": 5836,
+        "no_distribution": 5123,
+        "unseen_transition": 45331,
+        "ranking": 63401
+      },
+      "categories_top1": {
+        "oov_target": 5836,
+        "no_distribution": 5123,
+        "unseen_transition": 45331,
+        "ranking": 76034
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 13102,
+        "possible_artifact_apostrophe_fragment": 288,
+        "possible_artifact_numeric": 5708,
+        "possible_artifact_single_character": 2317,
+        "rare_context": 5694
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "bryant",
+              "purchased",
+              "the"
+            ],
+            "target": "freehold",
+            "top": [
+              "first",
+              "song",
+              "same"
+            ],
+            "used_order": 1,
+            "context_count": 130519,
+            "note": "'freehold' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "version",
+              "of",
+              "the"
+            ],
+            "target": "nazarov",
+            "top": [
+              "first",
+              "song",
+              "same"
+            ],
+            "used_order": 1,
+            "context_count": 130519,
+            "note": "'nazarov' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "peavey",
+              "founder",
+              "of"
+            ],
+            "target": "peavey",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 56726,
+            "note": "'peavey' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "move",
+              "as",
+              "a"
+            ],
+            "target": "provocation",
+            "top": [
+              "new",
+              "large",
+              "number"
+            ],
+            "used_order": 1,
+            "context_count": 36512,
+            "note": "'provocation' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "southern",
+              "baptist",
+              "convention"
+            ],
+            "target": "9,469",
+            "top": [
+              "in",
+              "centre",
+              "nixon"
+            ],
+            "used_order": 1,
+            "context_count": 56,
+            "note": "'9,469' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [
+          {
+            "context": [
+              "and",
+              "newaygo",
+              "muskegon"
+            ],
+            "target": "county",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'muskegon' never occurs in training."
+          },
+          {
+            "context": [
+              "into",
+              "calligraphy",
+              "shufa"
+            ],
+            "target": "bi",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'shufa' never occurs in training."
+          },
+          {
+            "context": [
+              "dedicated",
+              "to",
+              "jasaw"
+            ],
+            "target": "chan",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'jasaw' never occurs in training."
+          },
+          {
+            "context": [
+              "that",
+              "the",
+              "hunyani"
+            ],
+            "target": "was",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'hunyani' never occurs in training."
+          },
+          {
+            "context": [
+              "tikal",
+              "yax",
+              "ehb"
+            ],
+            "target": "xook",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'ehb' never occurs in training."
+          }
+        ],
+        "unseen_transition": [
+          {
+            "context": [
+              "with",
+              "recurring",
+              "hamstring"
+            ],
+            "target": "issues",
+            "top": [
+              "injury",
+              "strain",
+              "tear"
+            ],
+            "used_order": 1,
+            "context_count": 3,
+            "note": "The order-1 context was seen 3 times but never followed by 'issues'."
+          },
+          {
+            "context": [
+              "community",
+              "in",
+              "rhodesia"
+            ],
+            "target": "heard",
+            "top": [
+              "regiment",
+              "at",
+              "each"
+            ],
+            "used_order": 1,
+            "context_count": 16,
+            "note": "The order-1 context was seen 16 times but never followed by 'heard'."
+          },
+          {
+            "context": [
+              "it",
+              "took",
+              "off"
+            ],
+            "target": "while",
+            "top": [
+              "the",
+              "and",
+              "to"
+            ],
+            "used_order": 1,
+            "context_count": 788,
+            "note": "The order-1 context was seen 788 times but never followed by 'while'."
+          },
+          {
+            "context": [
+              "us",
+              "200,000",
+              "blythe's"
+            ],
+            "target": "alleged",
+            "top": [
+              "far",
+              "proposal"
+            ],
+            "used_order": 1,
+            "context_count": 2,
+            "note": "The order-1 context was seen 2 times but never followed by 'alleged'."
+          },
+          {
+            "context": [
+              "battle",
+              "of",
+              "cocos"
+            ],
+            "target": "on",
+            "top": [
+              "islands"
+            ],
+            "used_order": 1,
+            "context_count": 2,
+            "note": "The order-1 context was seen 2 times but never followed by 'on'."
+          }
+        ],
+        "ranking": [
+          {
+            "context": [
+              "memory",
+              "lane",
+              "the"
+            ],
+            "target": "group",
+            "top": [
+              "first",
+              "song",
+              "same"
+            ],
+            "used_order": 1,
+            "context_count": 130519,
+            "note": "P('group') = 0.00144 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "but",
+              "no",
+              "further"
+            ],
+            "target": "the",
+            "top": [
+              "south",
+              "inland",
+              "north"
+            ],
+            "used_order": 1,
+            "context_count": 564,
+            "note": "P('the') = 0.007092 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "have",
+              "often",
+              "been"
+            ],
+            "target": "noted",
+            "top": [
+              "a",
+              "used",
+              "the"
+            ],
+            "used_order": 1,
+            "context_count": 3258,
+            "note": "P('noted') = 0.00399 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "without",
+              "its",
+              "armoured"
+            ],
+            "target": "support",
+            "top": [
+              "brigade",
+              "division",
+              "vehicles"
+            ],
+            "used_order": 1,
+            "context_count": 43,
+            "note": "P('support') = 0.04651 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "bavaria",
+              "the",
+              "social"
+            ],
+            "target": "democratic",
+            "top": [
+              "and",
+              "sciences",
+              "behaviour"
+            ],
+            "used_order": 1,
+            "context_count": 253,
+            "note": "P('democratic') = 0.01186 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": true
+    },
+    "B1": {
+      "config_id": "B1",
+      "n_samples": 155804,
+      "errors_top3": 118992,
+      "errors_top1": 132203,
+      "categories_top3": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 45331,
+        "ranking": 67825
+      },
+      "categories_top1": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 45331,
+        "ranking": 81036
+      },
+      "attributes_top3": {
+        "backoff_applied": 4973,
+        "context_has_oov_token": 12431,
+        "possible_artifact_apostrophe_fragment": 288,
+        "possible_artifact_numeric": 5708,
+        "possible_artifact_single_character": 2317,
+        "rare_context": 5694
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "series",
+              "creator",
+              "stephen"
+            ],
+            "target": "hillenburg",
+            "top": [
+              "thomas",
+              "hague",
+              "holden"
+            ],
+            "used_order": 1,
+            "context_count": 74,
+            "note": "'hillenburg' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "agent",
+              "and",
+              "marcia"
+            ],
+            "target": "jeannine",
+            "top": [
+              "cross",
+              "a",
+              "ann"
+            ],
+            "used_order": 1,
+            "context_count": 7,
+            "note": "'jeannine' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "the",
+              "oval",
+              "shaped"
+            ],
+            "target": "caldera",
+            "top": [
+              "with",
+              "and",
+              "like"
+            ],
+            "used_order": 1,
+            "context_count": 103,
+            "note": "'caldera' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "keeping",
+              "sonic",
+              "and"
+            ],
+            "target": "robotnik",
+            "top": [
+              "the",
+              "a",
+              "was"
+            ],
+            "used_order": 1,
+            "context_count": 49935,
+            "note": "'robotnik' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "of",
+              "which",
+              "is"
+            ],
+            "target": "housa",
+            "top": [
+              "a",
+              "the",
+              "not"
+            ],
+            "used_order": 1,
+            "context_count": 11659,
+            "note": "'housa' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [
+          {
+            "context": [
+              "image",
+              "of",
+              "a"
+            ],
+            "target": "suspension",
+            "top": [
+              "new",
+              "large",
+              "number"
+            ],
+            "used_order": 1,
+            "context_count": 36512,
+            "note": "The order-1 context was seen 36512 times but never followed by 'suspension'."
+          },
+          {
+            "context": [
+              "hit",
+              "list",
+              "including"
+            ],
+            "target": "turner",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 1272,
+            "note": "The order-1 context was seen 1272 times but never followed by 'turner'."
+          },
+          {
+            "context": [
+              "track",
+              "plates",
+              "bolted"
+            ],
+            "target": "into",
+            "top": [
+              "but",
+              "together"
+            ],
+            "used_order": 1,
+            "context_count": 2,
+            "note": "The order-1 context was seen 2 times but never followed by 'into'."
+          },
+          {
+            "context": [
+              "company",
+              "commander",
+              "requested"
+            ],
+            "target": "permission",
+            "top": [
+              "that",
+              "a",
+              "the"
+            ],
+            "used_order": 1,
+            "context_count": 50,
+            "note": "The order-1 context was seen 50 times but never followed by 'permission'."
+          },
+          {
+            "context": [
+              "thirteenth",
+              "seeded",
+              "ohio"
+            ],
+            "target": "bobcats",
+            "top": [
+              "state",
+              "and",
+              "columbia"
+            ],
+            "used_order": 1,
+            "context_count": 31,
+            "note": "The order-1 context was seen 31 times but never followed by 'bobcats'."
+          }
+        ],
+        "ranking": [
+          {
+            "context": [
+              "their",
+              "old",
+              "glasses"
+            ],
+            "target": "to",
+            "top": [
+              "and",
+              "in",
+              "that"
+            ],
+            "used_order": 1,
+            "context_count": 15,
+            "note": "P('to') = 0.06667 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "emotions",
+              "the",
+              "platform"
+            ],
+            "target": "was",
+            "top": [
+              "and",
+              "game",
+              "for"
+            ],
+            "used_order": 1,
+            "context_count": 50,
+            "note": "P('was') = 0.02 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "later",
+              "on",
+              "1"
+            ],
+            "target": "november",
+            "top": [
+              "0",
+              "in",
+              "and"
+            ],
+            "used_order": 1,
+            "context_count": 1168,
+            "note": "P('november') = 0.005137 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "duntroon",
+              "was",
+              "established"
+            ],
+            "target": "as",
+            "top": [
+              "in",
+              "the",
+              "by"
+            ],
+            "used_order": 1,
+            "context_count": 421,
+            "note": "P('as') = 0.02138 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "60m",
+              "in",
+              "ten"
+            ],
+            "target": "days",
+            "top": [
+              "years",
+              "in",
+              "year"
+            ],
+            "used_order": 1,
+            "context_count": 336,
+            "note": "P('days') = 0.03869 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": true
+    },
+    "I3-moderate": {
+      "config_id": "I3-moderate",
+      "n_samples": 155804,
+      "errors_top3": 115619,
+      "errors_top1": 129832,
+      "categories_top3": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 109783
+      },
+      "categories_top1": {
+        "oov_target": 5836,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 123996
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 12336,
+        "possible_artifact_apostrophe_fragment": 274,
+        "possible_artifact_numeric": 5461,
+        "possible_artifact_single_character": 2599
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "anime",
+              "and",
+              "manga"
+            ],
+            "target": "shikamaru",
+            "top": [
+              "and",
+              "artist",
+              "the"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'shikamaru' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "and",
+              "munts",
+              "or"
+            ],
+            "target": "kaffirs",
+            "top": [
+              "the",
+              "a",
+              "in"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'kaffirs' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "george",
+              "wynyard",
+              "teo"
+            ],
+            "target": "rene",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'rene' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "success",
+              "of",
+              "the"
+            ],
+            "target": "nazarov",
+            "top": [
+              "film",
+              "pilot",
+              "first"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'nazarov' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "what",
+              "designates",
+              "a"
+            ],
+            "target": "nazarov",
+            "top": [
+              "the",
+              "of",
+              "new"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'nazarov' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [],
+        "ranking": [
+          {
+            "context": [
+              "men",
+              "in",
+              "the"
+            ],
+            "target": "story",
+            "top": [
+              "moon",
+              "fighting",
+              "navy"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('story') = 0.0007983 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "the",
+              "auto",
+              "trail"
+            ],
+            "target": "the",
+            "top": [
+              "of",
+              "and",
+              "in"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('the') = 0.03648 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "million",
+              "paid",
+              "downloads"
+            ],
+            "target": "by",
+            "top": [
+              "and",
+              "in",
+              "on"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('by') = 0.00247 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "the",
+              "bridge",
+              "its"
+            ],
+            "target": "nickname",
+            "top": [
+              "the",
+              "first",
+              "own"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('nickname') = 5.636e-06 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "lgbtq",
+              "youth",
+              "which"
+            ],
+            "target": "gave",
+            "top": [
+              "was",
+              "the",
+              "is"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('gave') = 0.001899 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": false
+    }
+  },
+  "test": {
+    "M0": {
+      "config_id": "M0",
+      "n_samples": 174425,
+      "errors_top3": 149736,
+      "errors_top1": 161471,
+      "categories_top3": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 141909
+      },
+      "categories_top1": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 153644
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 18161,
+        "possible_artifact_apostrophe_fragment": 194,
+        "possible_artifact_numeric": 6622,
+        "possible_artifact_single_character": 5279
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "transfer",
+              "of",
+              "acylated"
+            ],
+            "target": "amines",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'amines' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "departure",
+              "for",
+              "poquita"
+            ],
+            "target": "ropa",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'ropa' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "go",
+              "down",
+              "received"
+            ],
+            "target": "1.78",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'1.78' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "temnospondyl",
+              "the",
+              "dvinosaur"
+            ],
+            "target": "trimerorhachis",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'trimerorhachis' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "the",
+              "procurator",
+              "of"
+            ],
+            "target": "rhaetia",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "'rhaetia' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [],
+        "ranking": [
+          {
+            "context": [
+              "work",
+              "bai",
+              "juyi's"
+            ],
+            "target": "concern",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('concern') = 2.915e-05 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "mendes",
+              "considers",
+              "the"
+            ],
+            "target": "voice",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('voice') = 0.0001265 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "the",
+              "traditional",
+              "naval"
+            ],
+            "target": "armament",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('armament') = 2.915e-05 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "have",
+              "these",
+              "employees"
+            ],
+            "target": "airlifted",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('airlifted') = 1.166e-06 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "and",
+              "u",
+              "11"
+            ],
+            "target": "in",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('in') = 0.02617 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": false
+    },
+    "M1": {
+      "config_id": "M1",
+      "n_samples": 174425,
+      "errors_top3": 134101,
+      "errors_top1": 148341,
+      "categories_top3": {
+        "oov_target": 7827,
+        "no_distribution": 6935,
+        "unseen_transition": 49763,
+        "ranking": 69576
+      },
+      "categories_top1": {
+        "oov_target": 7827,
+        "no_distribution": 6935,
+        "unseen_transition": 49763,
+        "ranking": 83816
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 17624,
+        "possible_artifact_apostrophe_fragment": 154,
+        "possible_artifact_numeric": 6491,
+        "possible_artifact_single_character": 2375,
+        "rare_context": 6616
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "command",
+              "of",
+              "four"
+            ],
+            "target": "valentines",
+            "top": [
+              "days",
+              "of",
+              "years"
+            ],
+            "used_order": 1,
+            "context_count": 1218,
+            "note": "'valentines' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "a",
+              "senator",
+              "under"
+            ],
+            "target": "commodus",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 1193,
+            "note": "'commodus' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "5,100",
+              "t",
+              "to"
+            ],
+            "target": "42,001",
+            "top": [
+              "the",
+              "be",
+              "a"
+            ],
+            "used_order": 1,
+            "context_count": 39442,
+            "note": "'42,001' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "accentuation",
+              "of",
+              "background"
+            ],
+            "target": "verticals",
+            "top": [
+              "vocals",
+              "and",
+              "in"
+            ],
+            "used_order": 1,
+            "context_count": 114,
+            "note": "'verticals' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "compartments",
+              "to",
+              "preserve"
+            ],
+            "target": "buoyancy",
+            "top": [
+              "the",
+              "them",
+              "its"
+            ],
+            "used_order": 1,
+            "context_count": 39,
+            "note": "'buoyancy' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [
+          {
+            "context": [
+              "ceded",
+              "the",
+              "bintulu"
+            ],
+            "target": "region",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'bintulu' never occurs in training."
+          },
+          {
+            "context": [
+              "return",
+              "at",
+              "ufc"
+            ],
+            "target": "116",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'ufc' never occurs in training."
+          },
+          {
+            "context": [
+              "on",
+              "his",
+              "metamorfosis"
+            ],
+            "target": "world",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'metamorfosis' never occurs in training."
+          },
+          {
+            "context": [
+              "groups",
+              "of",
+              "dreamings"
+            ],
+            "target": "rendered",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'dreamings' never occurs in training."
+          },
+          {
+            "context": [
+              "pop's",
+              "finest",
+              "lyricists"
+            ],
+            "target": "observant",
+            "top": [],
+            "used_order": null,
+            "context_count": null,
+            "note": "The order-1 context 'lyricists' never occurs in training."
+          }
+        ],
+        "unseen_transition": [
+          {
+            "context": [
+              "light",
+              "machine",
+              "gun"
+            ],
+            "target": "a",
+            "top": [
+              "and",
+              "fire",
+              "ridge"
+            ],
+            "used_order": 1,
+            "context_count": 274,
+            "note": "The order-1 context was seen 274 times but never followed by 'a'."
+          },
+          {
+            "context": [
+              "which",
+              "bacon",
+              "painted"
+            ],
+            "target": "three",
+            "top": [
+              "by",
+              "in",
+              "on"
+            ],
+            "used_order": 1,
+            "context_count": 67,
+            "note": "The order-1 context was seen 67 times but never followed by 'three'."
+          },
+          {
+            "context": [
+              "paintings",
+              "are",
+              "grouped"
+            ],
+            "target": "for",
+            "top": [
+              "into",
+              "together",
+              "with"
+            ],
+            "used_order": 1,
+            "context_count": 17,
+            "note": "The order-1 context was seen 17 times but never followed by 'for'."
+          },
+          {
+            "context": [
+              "extension",
+              "with",
+              "butler"
+            ],
+            "target": "through",
+            "top": [
+              "yeats",
+              "in",
+              "of"
+            ],
+            "used_order": 1,
+            "context_count": 14,
+            "note": "The order-1 context was seen 14 times but never followed by 'through'."
+          },
+          {
+            "context": [
+              "january",
+              "2000",
+              "american"
+            ],
+            "target": "beauty",
+            "top": [
+              "civil",
+              "singer",
+              "and"
+            ],
+            "used_order": 1,
+            "context_count": 1009,
+            "note": "The order-1 context was seen 1009 times but never followed by 'beauty'."
+          }
+        ],
+        "ranking": [
+          {
+            "context": [
+              "two",
+              "years",
+              "as"
+            ],
+            "target": "head",
+            "top": [
+              "a",
+              "the",
+              "well"
+            ],
+            "used_order": 1,
+            "context_count": 15032,
+            "note": "P('head') = 0.0009313 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "dissorophoid",
+              "phonerpeton",
+              "are"
+            ],
+            "target": "able",
+            "top": [
+              "the",
+              "not",
+              "also"
+            ],
+            "used_order": 1,
+            "context_count": 4697,
+            "note": "P('able') = 0.004045 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "what",
+              "they",
+              "can"
+            ],
+            "target": "do",
+            "top": [
+              "be",
+              "also",
+              "only"
+            ],
+            "used_order": 1,
+            "context_count": 1248,
+            "note": "P('do') = 0.01763 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "cooling",
+              "systems",
+              "were"
+            ],
+            "target": "determined",
+            "top": [
+              "the",
+              "also",
+              "not"
+            ],
+            "used_order": 1,
+            "context_count": 7320,
+            "note": "P('determined') = 0.0004098 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "featuring",
+              "only",
+              "three"
+            ],
+            "target": "tropical",
+            "top": [
+              "years",
+              "of",
+              "days"
+            ],
+            "used_order": 1,
+            "context_count": 1949,
+            "note": "P('tropical') = 0.0005131 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": true
+    },
+    "B1": {
+      "config_id": "B1",
+      "n_samples": 174425,
+      "errors_top3": 133165,
+      "errors_top1": 148181,
+      "categories_top3": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 49763,
+        "ranking": 75575
+      },
+      "categories_top1": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 49763,
+        "ranking": 90591
+      },
+      "attributes_top3": {
+        "backoff_applied": 6733,
+        "context_has_oov_token": 16724,
+        "possible_artifact_apostrophe_fragment": 154,
+        "possible_artifact_numeric": 6491,
+        "possible_artifact_single_character": 2375,
+        "rare_context": 6616
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "bhd",
+              "operated",
+              "under"
+            ],
+            "target": "pgeo",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 1193,
+            "note": "'pgeo' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "with",
+              "the",
+              "julio"
+            ],
+            "target": "claudian",
+            "top": [
+              "jones",
+              "argentino",
+              "avenue"
+            ],
+            "used_order": 1,
+            "context_count": 25,
+            "note": "'claudian' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "that",
+              "releases",
+              "through"
+            ],
+            "target": "pathé",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 1345,
+            "note": "'pathé' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "british",
+              "executioner",
+              "albert"
+            ],
+            "target": "pierrepoint",
+            "top": [
+              "r",
+              "balink's",
+              "grossman"
+            ],
+            "used_order": 1,
+            "context_count": 42,
+            "note": "'pierrepoint' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "lumber",
+              "mill",
+              "on"
+            ],
+            "target": "abaco",
+            "top": [
+              "the",
+              "a",
+              "september"
+            ],
+            "used_order": 1,
+            "context_count": 15055,
+            "note": "'abaco' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [
+          {
+            "context": [
+              "other",
+              "olmec",
+              "colossal"
+            ],
+            "target": "heads",
+            "top": [
+              "woodpile",
+              "and"
+            ],
+            "used_order": 1,
+            "context_count": 3,
+            "note": "The order-1 context was seen 3 times but never followed by 'heads'."
+          },
+          {
+            "context": [
+              "regarding",
+              "the",
+              "jewish"
+            ],
+            "target": "tax",
+            "top": [
+              "community",
+              "and",
+              "faith"
+            ],
+            "used_order": 1,
+            "context_count": 193,
+            "note": "The order-1 context was seen 193 times but never followed by 'tax'."
+          },
+          {
+            "context": [
+              "takes",
+              "her",
+              "from"
+            ],
+            "target": "cold",
+            "top": [
+              "the",
+              "a",
+              "his"
+            ],
+            "used_order": 1,
+            "context_count": 9207,
+            "note": "The order-1 context was seen 9207 times but never followed by 'cold'."
+          },
+          {
+            "context": [
+              "while",
+              "allowing",
+              "eight"
+            ],
+            "target": "runs",
+            "top": [
+              "years",
+              "of",
+              "months"
+            ],
+            "used_order": 1,
+            "context_count": 419,
+            "note": "The order-1 context was seen 419 times but never followed by 'runs'."
+          },
+          {
+            "context": [
+              "is",
+              "the",
+              "primary"
+            ],
+            "target": "element",
+            "top": [
+              "school",
+              "schools",
+              "elections"
+            ],
+            "used_order": 1,
+            "context_count": 201,
+            "note": "The order-1 context was seen 201 times but never followed by 'element'."
+          }
+        ],
+        "ranking": [
+          {
+            "context": [
+              "some",
+              "of",
+              "steiner's"
+            ],
+            "target": "earlier",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": 0,
+            "context_count": 1715017,
+            "note": "P('earlier') = 0.0001767 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "the",
+              "second",
+              "half"
+            ],
+            "target": "and",
+            "top": [
+              "of",
+              "a",
+              "the"
+            ],
+            "used_order": 1,
+            "context_count": 495,
+            "note": "P('and') = 0.0101 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "in",
+              "1789",
+              "he"
+            ],
+            "target": "purchased",
+            "top": [
+              "was",
+              "had",
+              "is"
+            ],
+            "used_order": 1,
+            "context_count": 8630,
+            "note": "P('purchased') = 0.0003476 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "he",
+              "only",
+              "cut"
+            ],
+            "target": "away",
+            "top": [
+              "off",
+              "from",
+              "short"
+            ],
+            "used_order": 1,
+            "context_count": 202,
+            "note": "P('away') = 0.00495 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "spoken",
+              "by",
+              "the"
+            ],
+            "target": "respective",
+            "top": [
+              "first",
+              "song",
+              "same"
+            ],
+            "used_order": 1,
+            "context_count": 130519,
+            "note": "P('respective') = 5.363e-05 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": true
+    },
+    "I3-moderate": {
+      "config_id": "I3-moderate",
+      "n_samples": 174425,
+      "errors_top3": 129786,
+      "errors_top1": 145952,
+      "categories_top3": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 121959
+      },
+      "categories_top1": {
+        "oov_target": 7827,
+        "no_distribution": 0,
+        "unseen_transition": 0,
+        "ranking": 138125
+      },
+      "attributes_top3": {
+        "context_has_oov_token": 16613,
+        "possible_artifact_apostrophe_fragment": 155,
+        "possible_artifact_numeric": 6267,
+        "possible_artifact_single_character": 2745
+      },
+      "examples": {
+        "oov_target": [
+          {
+            "context": [
+              "there's",
+              "a",
+              "tunefully"
+            ],
+            "target": "grungy",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'grungy' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "subject",
+              "felt",
+              "isolated"
+            ],
+            "target": "unobserved",
+            "top": [
+              "from",
+              "and",
+              "teeth"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'unobserved' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "on",
+              "arriving",
+              "at"
+            ],
+            "target": "dürenstein",
+            "top": [
+              "the",
+              "this",
+              "their"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'dürenstein' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "still",
+              "reluctant",
+              "and"
+            ],
+            "target": "deliberating",
+            "top": [
+              "the",
+              "a",
+              "in"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'deliberating' does not occur in the training vocabulary."
+          },
+          {
+            "context": [
+              "consul",
+              "sextus",
+              "julius"
+            ],
+            "target": "frontinus",
+            "top": [
+              "africanus",
+              "caesar",
+              "caesar's"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "'frontinus' does not occur in the training vocabulary."
+          }
+        ],
+        "no_distribution": [],
+        "unseen_transition": [],
+        "ranking": [
+          {
+            "context": [
+              "from",
+              "this",
+              "period"
+            ],
+            "target": "is",
+            "top": [
+              "are",
+              "of",
+              "the"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('is') = 0.04717 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "and",
+              "a",
+              "commission"
+            ],
+            "target": "burial",
+            "top": [
+              "to",
+              "of",
+              "led"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('burial') = 4.373e-06 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "from",
+              "tres",
+              "zapotes"
+            ],
+            "target": "had",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('had') = 0.003328 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "through",
+              "the",
+              "2021"
+            ],
+            "target": "22",
+            "top": [
+              "the",
+              "of",
+              "and"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('22') = 0.0001878 under this model, outside the top 3."
+          },
+          {
+            "context": [
+              "provoke",
+              "desires",
+              "for"
+            ],
+            "target": "a",
+            "top": [
+              "love",
+              "sinful",
+              "the"
+            ],
+            "used_order": null,
+            "context_count": null,
+            "note": "P('a') = 0.02699 under this model, outside the top 3."
+          }
+        ]
+      },
+      "unseen_transition_applicable": false
+    }
+  }
+}

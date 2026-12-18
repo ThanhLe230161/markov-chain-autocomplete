@@ -1,0 +1,3961 @@
+{
+  "deterministic": {
+    "schema_version": 1,
+    "model_dir": "models/wikitext-2-markov-v1",
+    "artifact_sha256": {
+      "metadata.json": "049284cca2222bb77c6f230302d74cde645163940ef6b9a0fe725edd4c3e0c21",
+      "order_0.jsonl.gz": "c1ca30da152c4a76f045bed3bc9ebb653ee3618ed1a90d34b4dec8a2be3c7e73",
+      "order_1.jsonl.gz": "55a43059f5eea681d6d21d1d17d80e1b2ae40c7567617054471176731d382a2c",
+      "order_2.jsonl.gz": "6a906d604f5fb89a8b06bbb4eae5bbee149c7556e05120a828f8c8f6a9ab5bf8",
+      "order_3.jsonl.gz": "3722fe3d207ec1a07159409a2840d1a2ff84ddf941b4754ec1900d436d700e0d",
+      "vocabulary.json": "30b0ffe917f4e29c3ec1ae76db8736552bcf0a0301825461bee8f6b9e155e512"
+    },
+    "verified_content_sha256": {
+      "0": "2ac8c5decfac44621bc23f626d44a54b55856a61235541799e6a0e96fe69bd54",
+      "1": "89a07739b9ac35fefb06dc08a8050e35ed22becc659bcd1f340691cecba01f7a",
+      "2": "bdb23baf0ddf66210bac577e00516a964a966224b985f51e217a116213a3fb6d",
+      "3": "4de23abdd0a30469961618fb10e1caaa1375053a7cf9578b167d54e5dfca1389"
+    },
+    "phase3_gate": {
+      "integrity": {
+        "0": {
+          "expected": 1715017,
+          "observed": 1715017
+        },
+        "1": {
+          "expected": 1638179,
+          "observed": 1638179
+        },
+        "2": {
+          "expected": 1561763,
+          "observed": 1561763
+        },
+        "3": {
+          "expected": 1485741,
+          "observed": 1485741
+        }
+      },
+      "vocabulary_total": 1715017
+    },
+    "demo_digest": "31e40fab2f1db0d8e180fc8e667de14e2abf0c4c5fbc87fea64b926ba83960b5",
+    "demo_queries": [
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "language"
+        ],
+        "status": "ok",
+        "context_count": 201,
+        "top": [
+          [
+            "and",
+            22,
+            0.10945273631840796
+          ],
+          [
+            "of",
+            14,
+            0.06965174129353234
+          ],
+          [
+            "was",
+            9,
+            0.04477611940298507
+          ],
+          [
+            "in",
+            8,
+            0.03980099502487562
+          ],
+          [
+            "version",
+            6,
+            0.029850746268656716
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "language"
+        ],
+        "status": "ok",
+        "context_count": 201,
+        "top": [
+          [
+            "and",
+            22,
+            0.10945273631840796
+          ],
+          [
+            "of",
+            14,
+            0.06965174129353234
+          ],
+          [
+            "was",
+            9,
+            0.04477611940298507
+          ],
+          [
+            "in",
+            8,
+            0.03980099502487562
+          ],
+          [
+            "version",
+            6,
+            0.029850746268656716
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "natural",
+          "language"
+        ],
+        "status": "ok",
+        "context_count": 2,
+        "top": [
+          [
+            "require",
+            1,
+            0.5
+          ],
+          [
+            "was",
+            1,
+            0.5
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "natural",
+          "language"
+        ],
+        "status": "ok",
+        "context_count": 2,
+        "top": [
+          [
+            "require",
+            1,
+            0.5
+          ],
+          [
+            "was",
+            1,
+            0.5
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "natural language",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 2,
+        "context": [
+          "natural",
+          "language"
+        ],
+        "status": "ok",
+        "context_count": 2,
+        "top": [
+          [
+            "require",
+            1,
+            0.5
+          ],
+          [
+            "was",
+            1,
+            0.5
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 1169,
+        "top": [
+          [
+            "states",
+            776,
+            0.6638152266894782
+          ],
+          [
+            "kingdom",
+            158,
+            0.13515825491873396
+          ],
+          [
+            "nations",
+            55,
+            0.04704875962360992
+          ],
+          [
+            "in",
+            26,
+            0.022241231822070145
+          ],
+          [
+            "on",
+            12,
+            0.010265183917878529
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 1169,
+        "top": [
+          [
+            "states",
+            776,
+            0.6638152266894782
+          ],
+          [
+            "kingdom",
+            158,
+            0.13515825491873396
+          ],
+          [
+            "nations",
+            55,
+            0.04704875962360992
+          ],
+          [
+            "in",
+            26,
+            0.022241231822070145
+          ],
+          [
+            "on",
+            12,
+            0.010265183917878529
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "kingdom",
+            149,
+            0.17106773823191734
+          ],
+          [
+            "nations",
+            37,
+            0.04247990815154994
+          ],
+          [
+            "kingdom's",
+            6,
+            0.006888633754305396
+          ],
+          [
+            "arab",
+            4,
+            0.004592422502870264
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "kingdom",
+            149,
+            0.17106773823191734
+          ],
+          [
+            "nations",
+            37,
+            0.04247990815154994
+          ],
+          [
+            "kingdom's",
+            6,
+            0.006888633754305396
+          ],
+          [
+            "arab",
+            4,
+            0.004592422502870264
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "kingdom",
+            149,
+            0.17106773823191734
+          ],
+          [
+            "nations",
+            37,
+            0.04247990815154994
+          ],
+          [
+            "kingdom's",
+            6,
+            0.006888633754305396
+          ],
+          [
+            "arab",
+            4,
+            0.004592422502870264
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "song",
+            1055,
+            0.008083114335843824
+          ],
+          [
+            "same",
+            912,
+            0.006987488411648879
+          ],
+          [
+            "united",
+            871,
+            0.006673357901914664
+          ],
+          [
+            "game",
+            772,
+            0.005914847646702779
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "song",
+            1055,
+            0.008083114335843824
+          ],
+          [
+            "same",
+            912,
+            0.006987488411648879
+          ],
+          [
+            "united",
+            871,
+            0.006673357901914664
+          ],
+          [
+            "game",
+            772,
+            0.005914847646702779
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 17311,
+        "top": [
+          [
+            "season",
+            205,
+            0.011842181272023569
+          ],
+          [
+            "year",
+            203,
+            0.011726647796198949
+          ],
+          [
+            "first",
+            181,
+            0.010455779562128127
+          ],
+          [
+            "game",
+            152,
+            0.008780544162671135
+          ],
+          [
+            "song",
+            147,
+            0.008491710473109584
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 17311,
+        "top": [
+          [
+            "season",
+            205,
+            0.011842181272023569
+          ],
+          [
+            "year",
+            203,
+            0.011726647796198949
+          ],
+          [
+            "first",
+            181,
+            0.010455779562128127
+          ],
+          [
+            "game",
+            152,
+            0.008780544162671135
+          ],
+          [
+            "song",
+            147,
+            0.008491710473109584
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "one",
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 869,
+        "top": [
+          [
+            "most",
+            112,
+            0.12888377445339472
+          ],
+          [
+            "best",
+            52,
+            0.05983889528193326
+          ],
+          [
+            "first",
+            43,
+            0.04948216340621404
+          ],
+          [
+            "largest",
+            21,
+            0.024165707710011506
+          ],
+          [
+            "few",
+            19,
+            0.02186421173762946
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "one",
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 869,
+        "top": [
+          [
+            "most",
+            112,
+            0.12888377445339472
+          ],
+          [
+            "best",
+            52,
+            0.05983889528193326
+          ],
+          [
+            "first",
+            43,
+            0.04948216340621404
+          ],
+          [
+            "largest",
+            21,
+            0.024165707710011506
+          ],
+          [
+            "few",
+            19,
+            0.02186421173762946
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "song",
+            1055,
+            0.008083114335843824
+          ],
+          [
+            "same",
+            912,
+            0.006987488411648879
+          ],
+          [
+            "united",
+            871,
+            0.006673357901914664
+          ],
+          [
+            "game",
+            772,
+            0.005914847646702779
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "song",
+            1055,
+            0.008083114335843824
+          ],
+          [
+            "same",
+            912,
+            0.006987488411648879
+          ],
+          [
+            "united",
+            871,
+            0.006673357901914664
+          ],
+          [
+            "game",
+            772,
+            0.005914847646702779
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "in",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 11818,
+        "top": [
+          [
+            "united",
+            390,
+            0.03300050770011846
+          ],
+          [
+            "first",
+            192,
+            0.016246403790827552
+          ],
+          [
+            "early",
+            191,
+            0.01616178710441699
+          ],
+          [
+            "area",
+            146,
+            0.012354036215941784
+          ],
+          [
+            "late",
+            141,
+            0.011930952783888983
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "in",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 11818,
+        "top": [
+          [
+            "united",
+            390,
+            0.03300050770011846
+          ],
+          [
+            "first",
+            192,
+            0.016246403790827552
+          ],
+          [
+            "early",
+            191,
+            0.01616178710441699
+          ],
+          [
+            "area",
+            146,
+            0.012354036215941784
+          ],
+          [
+            "late",
+            141,
+            0.011930952783888983
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "in the",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 2,
+        "context": [
+          "in",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 11818,
+        "top": [
+          [
+            "united",
+            390,
+            0.03300050770011846
+          ],
+          [
+            "first",
+            192,
+            0.016246403790827552
+          ],
+          [
+            "early",
+            191,
+            0.01616178710441699
+          ],
+          [
+            "area",
+            146,
+            0.012354036215941784
+          ],
+          [
+            "late",
+            141,
+            0.011930952783888983
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "born"
+        ],
+        "status": "ok",
+        "context_count": 362,
+        "top": [
+          [
+            "in",
+            104,
+            0.287292817679558
+          ],
+          [
+            "on",
+            37,
+            0.10220994475138122
+          ],
+          [
+            "and",
+            16,
+            0.04419889502762431
+          ],
+          [
+            "to",
+            14,
+            0.03867403314917127
+          ],
+          [
+            "again",
+            8,
+            0.022099447513812154
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "born"
+        ],
+        "status": "ok",
+        "context_count": 362,
+        "top": [
+          [
+            "in",
+            104,
+            0.287292817679558
+          ],
+          [
+            "on",
+            37,
+            0.10220994475138122
+          ],
+          [
+            "and",
+            16,
+            0.04419889502762431
+          ],
+          [
+            "to",
+            14,
+            0.03867403314917127
+          ],
+          [
+            "again",
+            8,
+            0.022099447513812154
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "was",
+          "born"
+        ],
+        "status": "ok",
+        "context_count": 153,
+        "top": [
+          [
+            "in",
+            64,
+            0.41830065359477125
+          ],
+          [
+            "on",
+            34,
+            0.2222222222222222
+          ],
+          [
+            "and",
+            10,
+            0.06535947712418301
+          ],
+          [
+            "at",
+            5,
+            0.032679738562091505
+          ],
+          [
+            "around",
+            4,
+            0.026143790849673203
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "was",
+          "born"
+        ],
+        "status": "ok",
+        "context_count": 153,
+        "top": [
+          [
+            "in",
+            64,
+            0.41830065359477125
+          ],
+          [
+            "on",
+            34,
+            0.2222222222222222
+          ],
+          [
+            "and",
+            10,
+            0.06535947712418301
+          ],
+          [
+            "at",
+            5,
+            0.032679738562091505
+          ],
+          [
+            "around",
+            4,
+            0.026143790849673203
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "was born",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 2,
+        "context": [
+          "was",
+          "born"
+        ],
+        "status": "ok",
+        "context_count": 153,
+        "top": [
+          [
+            "in",
+            64,
+            0.41830065359477125
+          ],
+          [
+            "on",
+            34,
+            0.2222222222222222
+          ],
+          [
+            "and",
+            10,
+            0.06535947712418301
+          ],
+          [
+            "at",
+            5,
+            0.032679738562091505
+          ],
+          [
+            "around",
+            4,
+            0.026143790849673203
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 401,
+        "top": [
+          [
+            "of",
+            181,
+            0.4513715710723192
+          ],
+          [
+            "in",
+            42,
+            0.10473815461346633
+          ],
+          [
+            "the",
+            23,
+            0.057356608478802994
+          ],
+          [
+            "was",
+            11,
+            0.02743142144638404
+          ],
+          [
+            "he",
+            8,
+            0.0199501246882793
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 401,
+        "top": [
+          [
+            "of",
+            181,
+            0.4513715710723192
+          ],
+          [
+            "in",
+            42,
+            0.10473815461346633
+          ],
+          [
+            "the",
+            23,
+            0.057356608478802994
+          ],
+          [
+            "was",
+            11,
+            0.02743142144638404
+          ],
+          [
+            "he",
+            8,
+            0.0199501246882793
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "a",
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 255,
+        "top": [
+          [
+            "of",
+            134,
+            0.5254901960784314
+          ],
+          [
+            "the",
+            23,
+            0.09019607843137255
+          ],
+          [
+            "he",
+            8,
+            0.03137254901960784
+          ],
+          [
+            "they",
+            6,
+            0.023529411764705882
+          ],
+          [
+            "it",
+            4,
+            0.01568627450980392
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "a",
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 255,
+        "top": [
+          [
+            "of",
+            134,
+            0.5254901960784314
+          ],
+          [
+            "the",
+            23,
+            0.09019607843137255
+          ],
+          [
+            "he",
+            8,
+            0.03137254901960784
+          ],
+          [
+            "they",
+            6,
+            0.023529411764705882
+          ],
+          [
+            "it",
+            4,
+            0.01568627450980392
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "as",
+          "a",
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 239,
+        "top": [
+          [
+            "of",
+            123,
+            0.5146443514644351
+          ],
+          [
+            "the",
+            23,
+            0.09623430962343096
+          ],
+          [
+            "he",
+            8,
+            0.03347280334728033
+          ],
+          [
+            "they",
+            6,
+            0.02510460251046025
+          ],
+          [
+            "it",
+            4,
+            0.016736401673640166
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "as a result",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "as",
+          "a",
+          "result"
+        ],
+        "status": "ok",
+        "context_count": 239,
+        "top": [
+          [
+            "of",
+            123,
+            0.5146443514644351
+          ],
+          [
+            "the",
+            23,
+            0.09623430962343096
+          ],
+          [
+            "he",
+            8,
+            0.03347280334728033
+          ],
+          [
+            "they",
+            6,
+            0.02510460251046025
+          ],
+          [
+            "it",
+            4,
+            0.016736401673640166
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 56726,
+        "top": [
+          [
+            "the",
+            17311,
+            0.30516870570814086
+          ],
+          [
+            "a",
+            1797,
+            0.03167859535310087
+          ],
+          [
+            "his",
+            1048,
+            0.018474773472481755
+          ],
+          [
+            "their",
+            477,
+            0.008408842506081867
+          ],
+          [
+            "its",
+            443,
+            0.007809470084264711
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 56726,
+        "top": [
+          [
+            "the",
+            17311,
+            0.30516870570814086
+          ],
+          [
+            "a",
+            1797,
+            0.03167859535310087
+          ],
+          [
+            "his",
+            1048,
+            0.018474773472481755
+          ],
+          [
+            "their",
+            477,
+            0.008408842506081867
+          ],
+          [
+            "its",
+            443,
+            0.007809470084264711
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "history",
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 148,
+        "top": [
+          [
+            "the",
+            65,
+            0.4391891891891892
+          ],
+          [
+            "a",
+            3,
+            0.02027027027027027
+          ],
+          [
+            "world",
+            3,
+            0.02027027027027027
+          ],
+          [
+            "american",
+            2,
+            0.013513513513513514
+          ],
+          [
+            "british",
+            2,
+            0.013513513513513514
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "history",
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 148,
+        "top": [
+          [
+            "the",
+            65,
+            0.4391891891891892
+          ],
+          [
+            "a",
+            3,
+            0.02027027027027027
+          ],
+          [
+            "world",
+            3,
+            0.02027027027027027
+          ],
+          [
+            "american",
+            2,
+            0.013513513513513514
+          ],
+          [
+            "british",
+            2,
+            0.013513513513513514
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "the",
+          "history",
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 70,
+        "top": [
+          [
+            "the",
+            36,
+            0.5142857142857142
+          ],
+          [
+            "american",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "indian",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "sf",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "an",
+            1,
+            0.014285714285714285
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the history of",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "the",
+          "history",
+          "of"
+        ],
+        "status": "ok",
+        "context_count": 70,
+        "top": [
+          [
+            "the",
+            36,
+            0.5142857142857142
+          ],
+          [
+            "american",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "indian",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "sf",
+            2,
+            0.02857142857142857
+          ],
+          [
+            "an",
+            1,
+            0.014285714285714285
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": null,
+        "context": null,
+        "status": "unseen_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            1,
+            "unseen_context"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 1,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "unseen_context"
+          ],
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": null,
+        "context": null,
+        "status": "unseen_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            2,
+            "unseen_context"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 2,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "unseen_context"
+          ],
+          [
+            1,
+            "unseen_context"
+          ],
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "strict",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "unprecedented unknownxyz",
+        "mode": "next_word",
+        "strategy": "backoff",
+        "prefix": null,
+        "requested_order": 3,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "the",
+            130521,
+            0.0761047849671461
+          ],
+          [
+            "of",
+            56745,
+            0.03308713557941408
+          ],
+          [
+            "and",
+            49943,
+            0.029120994135918187
+          ],
+          [
+            "in",
+            44879,
+            0.02616825372576482
+          ],
+          [
+            "to",
+            39463,
+            0.023010267536706635
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "unseen_context"
+          ],
+          [
+            1,
+            "unseen_context"
+          ],
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "s",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "she",
+            2832,
+            0.0016512955848251066
+          ],
+          [
+            "some",
+            1770,
+            0.0010320597405156916
+          ],
+          [
+            "song",
+            1700,
+            0.000991243818574393
+          ],
+          [
+            "season",
+            1620,
+            0.0009445970506414805
+          ],
+          [
+            "such",
+            1584,
+            0.0009236060050716699
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "s",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "she",
+            2832,
+            0.0016512955848251066
+          ],
+          [
+            "some",
+            1770,
+            0.0010320597405156916
+          ],
+          [
+            "song",
+            1700,
+            0.000991243818574393
+          ],
+          [
+            "season",
+            1620,
+            0.0009445970506414805
+          ],
+          [
+            "such",
+            1584,
+            0.0009236060050716699
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "s",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 1169,
+        "top": [
+          [
+            "states",
+            776,
+            0.6638152266894782
+          ],
+          [
+            "saved",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "signed",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "signing",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "somali",
+            1,
+            0.000855431993156544
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "s",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 1169,
+        "top": [
+          [
+            "states",
+            776,
+            0.6638152266894782
+          ],
+          [
+            "saved",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "signed",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "signing",
+            1,
+            0.000855431993156544
+          ],
+          [
+            "somali",
+            1,
+            0.000855431993156544
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "s",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "state",
+            1,
+            0.001148105625717566
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "s",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "state",
+            1,
+            0.001148105625717566
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "s",
+        "requested_order": 3,
+        "used_order": null,
+        "context": null,
+        "status": "insufficient_context",
+        "context_count": null,
+        "top": [],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ]
+        ]
+      },
+      {
+        "input": "the united",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "s",
+        "requested_order": 3,
+        "used_order": 2,
+        "context": [
+          "the",
+          "united"
+        ],
+        "status": "ok",
+        "context_count": 871,
+        "top": [
+          [
+            "states",
+            666,
+            0.764638346727899
+          ],
+          [
+            "state",
+            1,
+            0.001148105625717566
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "insufficient_context"
+          ],
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "f",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "for",
+            13771,
+            0.008029658015051747
+          ],
+          [
+            "from",
+            9217,
+            0.0053742907504706955
+          ],
+          [
+            "first",
+            4210,
+            0.0024547861624695266
+          ],
+          [
+            "film",
+            1281,
+            0.0007469313715257633
+          ],
+          [
+            "four",
+            1233,
+            0.0007189433107660158
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "f",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "for",
+            13771,
+            0.008029658015051747
+          ],
+          [
+            "from",
+            9217,
+            0.0053742907504706955
+          ],
+          [
+            "first",
+            4210,
+            0.0024547861624695266
+          ],
+          [
+            "film",
+            1281,
+            0.0007469313715257633
+          ],
+          [
+            "four",
+            1233,
+            0.0007189433107660158
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "f",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "film",
+            561,
+            0.004298224779534014
+          ],
+          [
+            "following",
+            430,
+            0.0032945394923344492
+          ],
+          [
+            "final",
+            388,
+            0.0029727472628506193
+          ],
+          [
+            "french",
+            245,
+            0.0018771213386556747
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "f",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 130519,
+        "top": [
+          [
+            "first",
+            2225,
+            0.017047326442893373
+          ],
+          [
+            "film",
+            561,
+            0.004298224779534014
+          ],
+          [
+            "following",
+            430,
+            0.0032945394923344492
+          ],
+          [
+            "final",
+            388,
+            0.0029727472628506193
+          ],
+          [
+            "french",
+            245,
+            0.0018771213386556747
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "f",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 17311,
+        "top": [
+          [
+            "first",
+            181,
+            0.010455779562128127
+          ],
+          [
+            "film",
+            70,
+            0.0040436716538617065
+          ],
+          [
+            "four",
+            39,
+            0.0022529027785800934
+          ],
+          [
+            "french",
+            32,
+            0.001848535613193923
+          ],
+          [
+            "family",
+            28,
+            0.0016174686615446825
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "f",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 17311,
+        "top": [
+          [
+            "first",
+            181,
+            0.010455779562128127
+          ],
+          [
+            "film",
+            70,
+            0.0040436716538617065
+          ],
+          [
+            "four",
+            39,
+            0.0022529027785800934
+          ],
+          [
+            "french",
+            32,
+            0.001848535613193923
+          ],
+          [
+            "family",
+            28,
+            0.0016174686615446825
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "f",
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "one",
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 869,
+        "top": [
+          [
+            "first",
+            43,
+            0.04948216340621404
+          ],
+          [
+            "few",
+            19,
+            0.02186421173762946
+          ],
+          [
+            "finest",
+            9,
+            0.010356731875719217
+          ],
+          [
+            "five",
+            8,
+            0.009205983889528193
+          ],
+          [
+            "founders",
+            4,
+            0.004602991944764097
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "one of the",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "f",
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "one",
+          "of",
+          "the"
+        ],
+        "status": "ok",
+        "context_count": 869,
+        "top": [
+          [
+            "first",
+            43,
+            0.04948216340621404
+          ],
+          [
+            "few",
+            19,
+            0.02186421173762946
+          ],
+          [
+            "finest",
+            9,
+            0.010356731875719217
+          ],
+          [
+            "five",
+            8,
+            0.009205983889528193
+          ],
+          [
+            "founders",
+            4,
+            0.004602991944764097
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "l",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "later",
+            1899,
+            0.0011072776538075134
+          ],
+          [
+            "like",
+            1074,
+            0.0006262328594993519
+          ],
+          [
+            "long",
+            955,
+            0.0005568457921991444
+          ],
+          [
+            "large",
+            855,
+            0.0004985373322830036
+          ],
+          [
+            "life",
+            812,
+            0.0004734646945190631
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "l",
+        "requested_order": 0,
+        "used_order": 0,
+        "context": [],
+        "status": "ok",
+        "context_count": 1715017,
+        "top": [
+          [
+            "later",
+            1899,
+            0.0011072776538075134
+          ],
+          [
+            "like",
+            1074,
+            0.0006262328594993519
+          ],
+          [
+            "long",
+            955,
+            0.0005568457921991444
+          ],
+          [
+            "large",
+            855,
+            0.0004985373322830036
+          ],
+          [
+            "life",
+            812,
+            0.0004734646945190631
+          ]
+        ],
+        "trace": [
+          [
+            0,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "l",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 44804,
+        "top": [
+          [
+            "late",
+            162,
+            0.0036157485938755466
+          ],
+          [
+            "love",
+            157,
+            0.0035041514150522275
+          ],
+          [
+            "london",
+            119,
+            0.0026560128559950003
+          ],
+          [
+            "los",
+            57,
+            0.0012722078385858406
+          ],
+          [
+            "long",
+            52,
+            0.0011606106597625212
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "l",
+        "requested_order": 1,
+        "used_order": 1,
+        "context": [
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 44804,
+        "top": [
+          [
+            "late",
+            162,
+            0.0036157485938755466
+          ],
+          [
+            "love",
+            157,
+            0.0035041514150522275
+          ],
+          [
+            "london",
+            119,
+            0.0026560128559950003
+          ],
+          [
+            "los",
+            57,
+            0.0012722078385858406
+          ],
+          [
+            "long",
+            52,
+            0.0011606106597625212
+          ]
+        ],
+        "trace": [
+          [
+            1,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "l",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "born",
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 104,
+        "top": [
+          [
+            "lock",
+            3,
+            0.028846153846153848
+          ],
+          [
+            "london",
+            3,
+            0.028846153846153848
+          ],
+          [
+            "late",
+            1,
+            0.009615384615384616
+          ],
+          [
+            "long",
+            1,
+            0.009615384615384616
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "l",
+        "requested_order": 2,
+        "used_order": 2,
+        "context": [
+          "born",
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 104,
+        "top": [
+          [
+            "lock",
+            3,
+            0.028846153846153848
+          ],
+          [
+            "london",
+            3,
+            0.028846153846153848
+          ],
+          [
+            "late",
+            1,
+            0.009615384615384616
+          ],
+          [
+            "long",
+            1,
+            0.009615384615384616
+          ]
+        ],
+        "trace": [
+          [
+            2,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "strict",
+        "prefix": "l",
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "was",
+          "born",
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 64,
+        "top": [
+          [
+            "lock",
+            3,
+            0.046875
+          ],
+          [
+            "london",
+            2,
+            0.03125
+          ],
+          [
+            "late",
+            1,
+            0.015625
+          ],
+          [
+            "long",
+            1,
+            0.015625
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      },
+      {
+        "input": "he was born in",
+        "mode": "word_completion",
+        "strategy": "backoff",
+        "prefix": "l",
+        "requested_order": 3,
+        "used_order": 3,
+        "context": [
+          "was",
+          "born",
+          "in"
+        ],
+        "status": "ok",
+        "context_count": 64,
+        "top": [
+          [
+            "lock",
+            3,
+            0.046875
+          ],
+          [
+            "london",
+            2,
+            0.03125
+          ],
+          [
+            "late",
+            1,
+            0.015625
+          ],
+          [
+            "long",
+            1,
+            0.015625
+          ]
+        ],
+        "trace": [
+          [
+            3,
+            "selected"
+          ]
+        ]
+      }
+    ],
+    "invariants": {
+      "repeated_requests_identical": true,
+      "demo_digest": "31e40fab2f1db0d8e180fc8e667de14e2abf0c4c5fbc87fea64b926ba83960b5",
+      "models_unchanged": true,
+      "invalid_inputs_rejected": {
+        "order=-1": true,
+        "order=max+1": true,
+        "order=True": true,
+        "top_k=0": true,
+        "strategy=foo": true,
+        "text=None": true,
+        "prefix=''": true,
+        "prefix='a b'": true
+      },
+      "unseen_context_strict": "unseen_context",
+      "unknown_prefix_backoff": "no_prefix_match",
+      "artifact_loads_after_all_queries": 4,
+      "models_loaded_once": true,
+      "artifacts_unchanged": true
+    },
+    "unit_tests": {
+      "ran": 66,
+      "failures": [],
+      "errors": [],
+      "skipped": [
+        {
+          "test": "tests.test_preprocessing.ProcessedDatasetIntegrationTests.test_invariants_on_saved_data",
+          "reason": "split isolation (approved in Phase 3): this test reads validation/test records"
+        }
+      ],
+      "successful": true
+    }
+  },
+  "run": {
+    "utc": "2026-12-18T06:40:30.658913+00:00",
+    "platform": "macOS-15.4-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "cpu_count": 8,
+    "python": "3.14.2",
+    "versions": {
+      "python": "3.14.2",
+      "nltk": "3.10.4",
+      "datasets": "5.2.0",
+      "matplotlib": "3.11.2"
+    },
+    "init_seconds": {
+      "verify": 7.28930049999326,
+      "no_verify": 7.254954167001415,
+      "checksum_verification_only": 0.1632387919962639
+    },
+    "latency_ms": {
+      "next_word": {
+        "strict": {
+          "0": {
+            "n": 200,
+            "median": 0.015875004464760423,
+            "p95": 0.016874997527338564,
+            "max": 0.020541003323160112
+          },
+          "1": {
+            "n": 200,
+            "median": 0.03166650276398286,
+            "p95": 1.8890000064857304,
+            "max": 1.9110839930363
+          },
+          "2": {
+            "n": 200,
+            "median": 0.023603992303833365,
+            "p95": 0.6069579976610839,
+            "max": 0.6287500000325963
+          },
+          "3": {
+            "n": 200,
+            "median": 0.013354503607843071,
+            "p95": 0.056917007896117866,
+            "max": 0.05720800254493952
+          }
+        },
+        "backoff": {
+          "0": {
+            "n": 200,
+            "median": 0.015771001926623285,
+            "p95": 0.016707999748177826,
+            "max": 0.01691700890660286
+          },
+          "1": {
+            "n": 200,
+            "median": 0.03141599881928414,
+            "p95": 1.887207996333018,
+            "max": 1.9728750048670918
+          },
+          "2": {
+            "n": 200,
+            "median": 0.02331250288989395,
+            "p95": 0.6080419989302754,
+            "max": 0.6362080021062866
+          },
+          "3": {
+            "n": 200,
+            "median": 0.021458006813190877,
+            "p95": 0.3660829970613122,
+            "max": 0.3775000077439472
+          }
+        }
+      },
+      "word_completion": {
+        "strict": {
+          "0": {
+            "n": 200,
+            "median": 0.6520000024465844,
+            "p95": 1.74245800008066,
+            "max": 1.8393339996691793
+          },
+          "1": {
+            "n": 200,
+            "median": 0.2718329997151159,
+            "p95": 0.7340829906752333,
+            "max": 0.7597500080009922
+          },
+          "2": {
+            "n": 200,
+            "median": 0.02116599353030324,
+            "p95": 0.2531249920139089,
+            "max": 0.26162499852944165
+          },
+          "3": {
+            "n": 200,
+            "median": 0.019833001715596765,
+            "p95": 0.03487500362098217,
+            "max": 0.037582998629659414
+          }
+        },
+        "backoff": {
+          "0": {
+            "n": 200,
+            "median": 0.6537500012200326,
+            "p95": 1.7484160052845255,
+            "max": 2.102083992213011
+          },
+          "1": {
+            "n": 200,
+            "median": 0.2717080060392618,
+            "p95": 0.7334169931709766,
+            "max": 0.7588750013383105
+          },
+          "2": {
+            "n": 200,
+            "median": 0.021041996660642326,
+            "p95": 0.25258401001337916,
+            "max": 0.2552920050220564
+          },
+          "3": {
+            "n": 200,
+            "median": 0.01974999759113416,
+            "p95": 0.035083008697256446,
+            "max": 0.038291997043415904
+          }
+        }
+      }
+    },
+    "warmup_discarded": 20,
+    "repeats": 200,
+    "cache": "none (unigram ranking and sorted vocabulary are built once at load time)",
+    "note": "Measurements on this machine and run only; not guarantees."
+  }
+}
