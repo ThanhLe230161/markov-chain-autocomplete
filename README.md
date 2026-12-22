@@ -1,294 +1,258 @@
 # markov-chain-autocomplete
 
-A next-word autocomplete system built on Markov chains and trained on the
-WikiText-2 dataset from Hugging Face.
-
-> **Status:** phases 1–5 (data, preprocessing, Markov models, prediction engine,
-> evaluation) are implemented. The interactive application is **not implemented
-> yet**. See the roadmap below.
-
-## Objective
-
-Build a simplified autocomplete system that predicts the next word of a text
-from the words before it, and compare how prediction quality changes with the
-amount of context the model uses. Four models will be compared:
-
-| Model        | Context used to predict the next word |
-|--------------|---------------------------------------|
-| Unigram      | none (word frequency only)            |
-| First-order  | the previous 1 word                   |
-| Second-order | the previous 2 words                  |
-| Third-order  | the previous 3 words                  |
-
-## How the Markov chain approach works
-
-A Markov chain of order *n* assumes the next word depends only on the previous
-*n* words. Training counts how often each word follows each *n*-word context
-in the corpus and normalizes those counts into transition probabilities
-
-P(w_t | w_{t-n}, …, w_{t-1}) = count(context, w_t) / count(context).
-
-To autocomplete, the model looks up the current context and suggests the most
-probable next words (or samples from the distribution). Higher orders capture
-more context but see each context less often, so unseen contexts will be
-handled explicitly by backing off to a lower order. The project uses plain
-Python data structures (`collections`, `math`, `random`) rather than
-machine-learning frameworks.
-
-## Planned architecture
+A next-word autocomplete system built on Markov chains and trained on Wikipedia
+text (WikiText-2). Type a phrase and it suggests the most likely next words;
+type the first letters of a word and it completes it.
 
 ```
-markov-chain-autocomplete/
-├── data/
-│   ├── cache/          # Hugging Face dataset cache
-│   ├── raw/            # unmodified WikiText-2 copy (Phase 1)
-│   ├── processed/      # tokenized sentence dataset (Phase 2)
-│   └── metadata/       # provenance JSON for raw and processed data
-├── notebooks/
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_markov_training.ipynb
-│   ├── 03b_prediction_engine.ipynb
-│   └── 04_model_evaluation.ipynb
-├── src/
-│   ├── __init__.py
-│   ├── data_loader.py   # dataset loading
-│   ├── preprocessing.py # cleaning, tokenization, sentence segmentation
-│   ├── pipeline.py      # Phase 2 dataset build, save, verify, metadata
-│   ├── inspection.py    # notebook display helpers
-│   ├── markov.py        # chain construction, transition probabilities, prediction
-│   ├── markov_pipeline.py   # Phase 3 training, audit and artifacts
-│   ├── visualization.py     # Phase 3 figures
-│   ├── prediction.py        # Phase 4 read-only prediction engine
-│   ├── prediction_cli.py    # terminal prototype
-│   ├── prediction_checks.py # Phase 4 checks report
-│   ├── prediction_viz.py    # Phase 4 inline figures
-│   └── evaluation.py    # metrics and model comparison
-├── tests/              # unittest suite
-├── models/             # serialized trained models
-├── results/
-│   ├── figures/        # charts and visualizations
-│   └── metrics/        # evaluation results and reports
-├── app.py              # interactive autocomplete application
-├── requirements.txt
-├── README.md
-└── .gitignore
+[next] > one of the
+   1. most                 count     112   12.89%
+   2. best                 count      52    5.98%
+   3. first                count      43    4.95%
 ```
 
-Reusable logic lives in `src/`; notebooks import from `src/` and only explore,
-demonstrate or visualize.
+The project uses plain word counts, with no machine-learning framework, and
+measures how much the previous one, two or three words help prediction.
 
-## Environment setup (macOS)
+## Quick start
 
-Requires Python 3. From the project root:
+You need Git, Python 3 and an internet connection for the setup. The project was
+developed with Python 3.14 on macOS.
+
+**1. Download the project and install its packages**
 
 ```bash
+git clone https://github.com/ThanhLe230161/markov-chain-autocomplete.git
+cd markov-chain-autocomplete
 python3 -m venv .venv
 source .venv/bin/activate
-which python            # should end in markov-chain-autocomplete/.venv/bin/python
-```
-
-## Installing dependencies
-
-With the virtual environment active:
-
-```bash
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-Dependencies: `datasets` and `huggingface_hub` (WikiText-2 download and dataset
-card), `matplotlib` (figures), `ipykernel` (Jupyter kernel for the notebooks),
-`nltk` (Punkt sentence segmentation only).
+On Windows, activate the environment with `.venv\Scripts\activate` instead.
 
-## Phase 1: data acquisition
+**2. Prepare the text and train the models (once)**
 
-`python -m src.data_loader` downloads `Salesforce/wikitext` (`wikitext-2-raw-v1`),
-saves it unmodified to `data/raw/wikitext-2-raw-v1/` and writes
-`data/metadata/wikitext-2-raw-v1_metadata.json`. `python -m src.data_loader --verify-offline`
-re-checks the local copy against the recorded SHA-256 fingerprints.
-
-## Phase 2: preprocessing and tokenization
-
-- **Input:** `data/raw/wikitext-2-raw-v1/` (read-only, loaded offline).
-- **Output:** `data/processed/wikitext-2-processed-v1/`, a `DatasetDict` with the
-  original `train` / `validation` / `test` splits and one record per sentence:
-  `sentence_id`, `source_row_id`, `sentence_index`, `sentence_text`, `tokens`,
-  `token_count`. Metadata in `data/metadata/wikitext-2-processed-v1_metadata.json`.
-- **Method:** each raw row is processed on its own. Empty rows and `= Heading =`
-  rows are skipped and counted; text is NFC-normalized, typographic quotes and
-  dashes are mapped to ASCII, WikiText markers are rejoined (`1 @,@ 000` → `1,000`)
-  and the corpus's space-separated punctuation is reattached; NLTK Punkt splits
-  sentences; each sentence is lowercased and tokenized (letters/digits with internal
-  apostrophes, numbers with internal separators; no punctuation tokens). No
-  sentence-boundary tokens are added, and splits are never mixed.
-- **Code:** `src/preprocessing.py` (text functions), `src/pipeline.py`
-  (dataset build, save, verify, metadata), `src/inspection.py` (notebook display),
-  `notebooks/02_preprocessing.ipynb` (walkthrough).
-
-From the project root, with `.venv` active:
+The dataset and trained models are not stored in this repository, so this step
+builds them on your computer. It usually takes a few minutes.
 
 ```bash
 python -c "import nltk; nltk.download('punkt_tab')"
+python -m src.data_loader --if-exists overwrite
+python -m src.pipeline --overwrite
+python -m src.markov --overwrite
 ```
+
+The overwrite options are needed because the repository already includes the
+metadata files from our original run. Afterwards, `git status` lists a few
+modified metadata files. This is expected.
+
+**3. Start the system**
 
 ```bash
-python -m src.pipeline
+python -m src.prediction --top-k 3
 ```
+
+Type a phrase and press Enter. Useful commands:
+
+| Command | What it does |
+|---|---|
+| `:mode word` | Complete a partly typed word, e.g. `I like ma` |
+| `:mode next` | Return to next-word suggestions |
+| `:topk 5` | Show five suggestions |
+| `:order 2` | Use at most two previous words (0 to 3) |
+| `:strategy strict` | Answer only when the exact context was seen in training |
+| `:strategy backoff` | Fall back to shorter contexts (default) |
+| `:help`, `:quit` | List the commands, or exit |
+
+### Try the blend
+
+The terminal tool uses backoff. The blend, our most accurate model, is available
+from Python. Run this from the project root:
+
+```python
+from src.prediction import MarkovPredictor
+from src.interpolation import InterpolatedModel
+
+models = MarkovPredictor.from_directory().models
+blend = InterpolatedModel(models, (0.1, 0.2, 0.3, 0.4))
+
+print(blend.top_k(["one", "of", "the"], 3))           # next word
+print(blend.top_k(["i", "like"], 3, prefix="ma"))     # complete "ma"
+```
+
+Enter the words in lowercase, as separate list items.
+
+## How it works
+
+A Markov chain of order *n* assumes that the next word depends only on the
+previous *n* words. Training counts how often each word follows each context and
+turns the counts into probabilities:
+
+    P(next word | context) = count(context, next word) / count(context)
+
+Longer contexts are more specific, but many never appear in the training text.
+We compare three ways of handling this:
+
+| Approach | What it does |
+|---|---|
+| **Strict** | Uses exactly *n* previous words. Gives no suggestion if that context is new. |
+| **Backoff** | Uses the longest context it has seen, up to *n* words, and falls back to overall word frequency if necessary. |
+| **Blend** (interpolation) | Takes a weighted average of the predictions from zero to *n* previous words. |
+
+## Results
+
+**Top-3 accuracy** is how often the author's actual next word is among the first
+three suggestions. These scores come from 174,425 positions in test articles
+that were not used for training or for choosing the models.
+
+| Model | Previous words used | Test Top-3 accuracy |
+|---|---|---|
+| Word frequency | 0 | 14.15% |
+| Best strict model | 1 | 23.12% |
+| Best backoff model | 1 | 23.65% |
+| **Selected blend** | 0 to 3 | **25.59%** |
+
+- The blend beats the best backoff model by 1.94 percentage points (95% interval:
+  1.49 to 2.51).
+- More context does not help strict prediction. With three previous words, it has
+  no suggestion at about three in four validation positions.
+- Typed letters help a great deal. For words of at least four letters, the
+  blend's Top-3 accuracy rises from 9.62% with no letters to 65.64% with three.
+
+The blend's weights (0.1, 0.2, 0.3 and 0.4 for zero to three previous words) were
+the best of ten hand-set combinations compared on the validation articles. See
+the [full evaluation report](results/reports/phase5_evaluation_report.md) for
+more.
+
+### Limitations
+
+- The models were trained and tested only on Wikipedia articles, so results may
+  differ for messages or other informal writing.
+- They cannot suggest a word that never appeared in the training text.
+- They use at most three previous words and do not understand meaning or topic.
+- `app.py` is a placeholder for a future graphical application. Use the terminal
+  tool above.
+
+## Notebooks
+
+| Notebook | Contents |
+|---|---|
+| `01_data_exploration.ipynb` | A first look at the dataset |
+| `02_preprocessing.ipynb` | Cleaning, sentence splitting and tokenization |
+| `03_markov_training.ipynb` | Training and inspecting the models |
+| `03b_prediction_engine.ipynb` | How suggestions are produced |
+| `04_model_evaluation.ipynb` | Evaluation results and figures |
+
+To open them in VS Code:
+
+1. Open the project folder and install the **Python** and **Jupyter** extensions.
+2. Press **Cmd+Shift+P** (**Ctrl+Shift+P** on Windows), choose **Python: Select
+   Interpreter**, and pick the one in `.venv`.
+3. In a notebook, use the kernel picker at the top right to select `.venv`.
+
+`04_model_evaluation.ipynb` displays saved results, so it does not repeat the
+experiments.
+
+## Project structure
+
+```
+markov-chain-autocomplete/
+├── configs/                 # registered protocol and frozen model choices
+├── data/                    # dataset (built locally) and its metadata
+├── models/                  # trained models (built locally) and metadata
+├── notebooks/               # walkthroughs of each stage
+├── results/
+│   ├── figures/             # training figures
+│   ├── metrics/             # saved evaluation results
+│   └── reports/             # evaluation report
+├── src/
+│   ├── data_loader.py       # dataset download and verification
+│   ├── preprocessing.py     # text cleaning and tokenization
+│   ├── pipeline.py          # builds the processed dataset
+│   ├── markov.py            # Markov chain training
+│   ├── markov_pipeline.py   # training checks and saved models
+│   ├── prediction.py        # strict and backoff prediction
+│   ├── prediction_cli.py    # terminal tool
+│   ├── interpolation.py     # the blend
+│   ├── evaluation.py        # accuracy and other metrics
+│   ├── experiments.py       # runs the evaluation
+│   └── ...                  # reporting, statistics and plotting helpers
+├── tests/                   # test suite
+├── app.py                   # placeholder for a graphical application
+└── requirements.txt
+```
+
+---
+
+# Technical details
+
+Run all commands from the project root with `.venv` active.
+
+## Data
+
+`python -m src.data_loader` downloads `Salesforce/wikitext`
+(`wikitext-2-raw-v1`) and saves an unmodified copy in `data/raw/`. To check the
+local copy against its recorded SHA-256 fingerprints without downloading it
+again:
 
 ```bash
-python -m unittest discover -s tests -t .
+python -m src.data_loader --verify-offline
 ```
 
-The first command is needed once. `python -m src.pipeline` refuses to replace
-existing output; add `--overwrite` to regenerate it.
+## Preprocessing
 
-## Using the environment in VS Code
+`python -m src.pipeline` builds `data/processed/wikitext-2-processed-v1/`, with
+one record per sentence and the original train, validation and test splits.
 
-1. Open the `markov-chain-autocomplete` folder in VS Code (**File → Open Folder…**).
-2. Install the **Python** and **Jupyter** extensions if they are missing.
-3. **Cmd+Shift+P → Python: Select Interpreter** and pick `./.venv/bin/python`.
-4. In a notebook, click the kernel picker (top right) → **Python Environments**
-   → `.venv`.
+- Empty rows and headings are skipped.
+- Unicode, quotation marks and dashes are normalized, and WikiText markers are
+  rejoined (`1 @,@ 000` becomes `1,000`).
+- NLTK Punkt splits the text into sentences.
+- Sentences are lowercased and tokenized. Punctuation is dropped, except for
+  apostrophes inside words and separators inside numbers.
+- No sentence-start or sentence-end markers are added.
 
-## Roadmap
+## Training
 
-1. **Project initialization** — folder structure, environment, placeholders. *(done)*
-2. **WikiText-2 data collection** — load the dataset splits from Hugging Face. *(done)*
-3. **Text preprocessing** — cleaning, tokenization, sentence segmentation. *(done)*
-4. **Markov chain construction** — order-*n* chains with normalized transition probabilities. *(done)*
-5. **Next-word prediction** — top-k suggestions with backoff for unseen contexts. *(done)*
-6. **Model evaluation** — compare unigram, first-, second- and third-order models on held-out data. *(done)*
-7. **Interactive autocomplete application** — `app.py`. *(planned)*
+`python -m src.markov` trains the models for zero to three previous words. It
+fits them twice and checks that the counts and saved probabilities agree. The
+models are saved in `models/wikitext-2-markov-v1/`, and the training statistics
+in `results/metrics/markov_training_statistics.json`. Use `--output-dir PATH` to
+save the output elsewhere.
 
-## Phase 3 — Markov model construction
+`pipeline` and `data_loader` refuse to replace existing files unless told to.
+Use `--overwrite` or `--if-exists overwrite`, as in the quick start.
 
-From the project root with `.venv` active, run `python -m src.markov`. The
-pipeline verifies the training corpus, fits orders 0–3 twice, and checks sparse
-MLE counts and saved distributions. Matching artifacts are reused. Pass
-`--overwrite` to rebuild, or `--output-dir PATH` to use another output root.
-Models and provenance are in `models/wikitext-2-markov-v1/`, run statistics
-are in `results/metrics/markov_training_statistics.json`, and the Phase 3
-notebook creates ten `results/figures/markov_*.png` figures. Open
-`notebooks/03_markov_training.ipynb` with the project virtual environment.
+## Prediction
 
-Run `python -m unittest tests.test_markov` for the offline Phase 3 fixtures.
-For full discovery under Phase 3 split isolation, apply the approved skip
-in memory (the Phase 2 integration test reads held-out records):
-
-```bash
-python - <<'PY'
-from unittest import main, skip
-from tests.test_preprocessing import ProcessedDatasetIntegrationTests as T
-T.test_invariants_on_saved_data = skip("Phase 3 split isolation")(T.test_invariants_on_saved_data)
-main(module=None, argv=["unittest","discover","-s","tests","-t","."])
-PY
-```
-
-## Phase 4 — Next-word prediction engine
-
-`src/prediction.py` is a read-only engine over the Phase 3 models (orders 0–3).
-`predict_next(text)` suggests the next word and `complete_word(context, prefix)`
-completes a partly typed word. Input follows the Phase 2 rules, and only the
-current (final) sentence is used as context. The `strict` strategy uses exactly
-the requested order; `backoff` falls back to shorter contexts down to the
-unigram model. Probabilities are `C(s, w) / C(s)` over the one selected context
-and are never renormalized. Each result is a JSON-serializable record with a
-backoff trace.
-
-From the project root with `.venv` active:
-
-```bash
-python -m src.prediction
-```
-
-Type text to get suggestions; `:mode word` switches to word completion (the
-last fragment on the line is the prefix), and `:help` lists the commands.
+`src/prediction.py` provides `predict_next(text)` and
+`complete_word(context, prefix)`. Only the current sentence is used as context.
+Each result records which context was used and which were tried first.
 
 ```bash
 python -m src.prediction_checks
 ```
 
-This writes `results/metrics/phase4_prediction_checks.json`: artifact
-checksums, demo query results, invariants, the unit-test summary and measured
-latency. It runs the test suite with the Phase 3 split-isolation skip applied.
-The Phase 4 tests alone run with:
+This runs the prediction checks and the test suite, then saves the outcome in
+`results/metrics/phase4_prediction_checks.json`.
 
-```bash
-python -m unittest tests.test_prediction
-```
+## Evaluation
 
-`notebooks/03b_prediction_engine.ipynb` walks through the engine with inline
-figures; no figures are saved. The models have no sentence-start tokens, so
-after a sentence boundary the engine answers from the unigram model. No
-smoothing or evaluation is done in this phase.
+Every word with at least three words before it in its sentence is one test
+position. An empty suggestion list, or a word never seen in training, counts as a
+miss. The metrics are Top-1, Top-3 and Top-5 accuracy, MRR@5, context and
+suggestion coverage, the rate of unseen words, and perplexity.
 
-## Phase 5 — Evaluation, comparison and interpolation
+The validation articles were used to choose the models. The choices were then
+frozen in `configs/evaluation_config.json` before the test articles were
+evaluated. The code refuses to read the test split without a verified frozen
+configuration.
 
-Phase 5 evaluates the frozen Phase 3 models through the Phase 4 engine. Every
-token at position 3 or later in a sentence is one sample, with the previous
-three tokens as context. OOV targets stay in the denominator, and an empty
-answer counts as a miss. The metrics are Top-1/3/5, MRR@5, context and
-suggestion coverage, OOV rate, and perplexity reported with a status
-(finite / infinite / undefined) instead of smoothing. The configurations are
-strict M0–M3, backoff B1–B3, and a pre-registered grid of exact linear
-interpolations (`src/interpolation.py`). Further analyses cover training size
-(nested subsets saved under `models/experiments/`), prefix completion,
-latency, error causes, and a paired article-level bootstrap.
+### Run a new evaluation
 
-The split protocol is enforced in code. The protocol is registered in
-`configs/evaluation_config.json` before any experiment. Validation alone
-selects the configurations. `--freeze-config` then locks them, and only after
-that does `--split test` read the test split, once. Without a verified frozen
-configuration it exits non-zero and reads nothing.
-
-```bash
-python -m src.experiments --register-protocol
-python -m src.experiments --split validation --experiment all
-python -m src.experiments --freeze-config
-python -m src.experiments --split test
-python -m src.experiments --report
-```
-
-Re-running is safe. An experiment whose inputs digest is unchanged is skipped
-(`--rerun` forces it), and `test_results.csv` is write-once: a rerun must
-reproduce it exactly. `--limit-sentences N` runs a smoke test into
-`results/logs/smoke/`. The results go to `results/metrics/`
-(`evaluation_summary.json`, with a stable `results_digest`, plus the CSV files
-and `error_analysis.json`), and the report goes to
-`results/reports/phase5_evaluation_report.md`. `notebooks/04_model_evaluation.ipynb`
-displays the precomputed results with inline figures; no figures are saved.
-The tests:
-
-```bash
-python -m unittest tests.test_evaluation
-```
-
-### Reproduce or inspect the frozen evaluation
-
-To view the saved evaluation on a fresh clone, open
-`notebooks/04_model_evaluation.ipynb` in VS Code, select the project
-`.venv` kernel and use **Run All**. It reads the committed metrics, frozen
-configuration and model metadata. The report tables are also available in
-`results/reports/phase5_evaluation_report.md`.
-
-In the original workspace, run the following offline acceptance checks:
-
-```bash
-python -m tests.phase5_audit
-python -m tests.phase5_mutations
-python -c 'from src.prediction_checks import run_unit_tests; r = run_unit_tests(); print(r); raise SystemExit(not r["successful"])'
-```
-
-The audit checks the original model files against the frozen SHA-256 values,
-executes the notebook through IPython and compares its key-numbers tables.
-The mutation checks use temporary fixtures. One legacy Phase 2 integration
-test reads held-out records directly and is skipped by the isolation suite.
-
-For a new experiment on a clone, first reproduce the local data and model
-artifacts using Phases 1–3 and install the Punkt resource described above.
-Keep the published freeze as the record of the original experiment. Use a
-separate output root for the new protocol, for example:
+Complete the quick start first. Use a separate output folder so that the
+published results stay unchanged:
 
 ```bash
 python -m src.experiments --root results/logs/new-run --register-protocol
@@ -298,9 +262,29 @@ python -m src.experiments --root results/logs/new-run --split test
 python -m src.experiments --root results/logs/new-run --report
 ```
 
-To run an individual validation experiment before the freeze, replace
-`all` with `samples`, `strict`, `backoff`, `interpolation`, `coverage`, `prefix`,
-`latency`, `error-analysis`, `bootstrap`, or `training-size`. Run the three
-model families before their dependent analyses. The frozen test results
-require the exact model artifacts from that run. Local datasets, compressed
-models, experimental models and run logs are excluded from Git.
+To run one validation experiment, replace `all` with `samples`, `strict`,
+`backoff`, `interpolation`, `coverage`, `prefix`, `latency`, `error-analysis`,
+`bootstrap` or `training-size`. Run `strict`, `backoff` and `interpolation`
+before the analyses that depend on them. Experiments whose inputs have not
+changed are skipped; add `--rerun` to force them.
+
+## Tests
+
+```bash
+python -m unittest tests.test_markov
+python -m unittest tests.test_prediction
+python -m unittest tests.test_evaluation
+```
+
+Maintainers can also run these acceptance checks in the original workspace:
+
+```bash
+python -m tests.phase5_audit
+python -m tests.phase5_mutations
+```
+
+## Data source
+
+The text comes from
+[WikiText-2](https://huggingface.co/datasets/Salesforce/wikitext) (Merity et al.,
+2016), whose dataset card lists the CC BY-SA 3.0 and GFDL licenses.
